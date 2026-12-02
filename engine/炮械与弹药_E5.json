@@ -1,0 +1,222 @@
+{
+  "equipment": [
+    {
+      "id": "S022E",
+      "army": "S",
+      "initial_operator_id": "S022",
+      "weapon": "C",
+      "MP": 0,
+      "SP": 0,
+      "position": null,
+      "ammo_id": "S022AM",
+      "range": 6,
+      "budget_per_round": 2,
+      "round_fire_count": 0,
+      "F_source": "operator_current_face",
+      "art_key": "equipment.C",
+      "status": "轻重炮对比测试器材组；门数未考定；不是历史实数",
+      "display_title": "重炮",
+      "entity_kind": "equipment",
+      "source_range_R6": 6,
+      "adjacent_bonus": 2,
+      "movement_note": "无独立移动力；按E5炮械牵引规则，与炮手及牵引部队分别保留。",
+      "rule_version": "E5"
+    },
+    {
+      "id": "S078E",
+      "army": "S",
+      "initial_operator_id": "S078",
+      "weapon": "K",
+      "MP": 0,
+      "SP": 0,
+      "position": null,
+      "ammo_id": "S078AM",
+      "range": 3,
+      "budget_per_round": 2,
+      "round_fire_count": 0,
+      "F_source": "operator_current_face",
+      "art_key": "equipment.K",
+      "status": "轻重炮对比测试器材组；门数未考定；不是历史实数",
+      "display_title": "轻炮",
+      "entity_kind": "equipment",
+      "source_range_R6": 3,
+      "adjacent_bonus": 1,
+      "movement_note": "无独立移动力；按E5炮械牵引规则，与炮手及牵引部队分别保留。",
+      "rule_version": "E5"
+    },
+    {
+      "id": "W048E",
+      "army": "W",
+      "initial_operator_id": "W048",
+      "weapon": "C",
+      "MP": 0,
+      "SP": 0,
+      "position": null,
+      "ammo_id": "W048AM",
+      "range": 6,
+      "budget_per_round": 2,
+      "round_fire_count": 0,
+      "F_source": "operator_current_face",
+      "art_key": "equipment.C",
+      "status": "轻重炮对比测试器材组；门数未考定；不是历史实数",
+      "display_title": "重炮",
+      "entity_kind": "equipment",
+      "source_range_R6": 6,
+      "adjacent_bonus": 2,
+      "movement_note": "无独立移动力；按E5炮械牵引规则，与炮手及牵引部队分别保留。",
+      "rule_version": "E5"
+    },
+    {
+      "id": "W049E",
+      "army": "W",
+      "initial_operator_id": "W049",
+      "weapon": "K",
+      "MP": 0,
+      "SP": 0,
+      "position": null,
+      "ammo_id": "W049AM",
+      "range": 3,
+      "budget_per_round": 2,
+      "round_fire_count": 0,
+      "F_source": "operator_current_face",
+      "art_key": "equipment.K",
+      "status": "轻重炮对比测试器材组；门数未考定；不是历史实数",
+      "display_title": "轻炮",
+      "entity_kind": "equipment",
+      "source_range_R6": 3,
+      "adjacent_bonus": 1,
+      "movement_note": "无独立移动力；按E5炮械牵引规则，与炮手及牵引部队分别保留。",
+      "rule_version": "E5"
+    },
+    {
+      "id": "Q060E",
+      "army": "Q",
+      "initial_operator_id": "Q060",
+      "weapon": "C",
+      "MP": 0,
+      "SP": 0,
+      "position": null,
+      "ammo_id": "Q060AM",
+      "range": 6,
+      "budget_per_round": 2,
+      "round_fire_count": 0,
+      "F_source": "operator_current_face",
+      "art_key": "equipment.C",
+      "status": "轻重炮对比测试器材组；门数未考定；不是历史实数",
+      "display_title": "重炮",
+      "scenario_availability": "可选重炮增援；默认历史测试不部署，确切到场时刻未证实",
+      "entity_kind": "equipment",
+      "source_range_R6": 6,
+      "adjacent_bonus": 2,
+      "movement_note": "无独立移动力；按E5炮械牵引规则，与炮手及牵引部队分别保留。",
+      "rule_version": "E5"
+    }
+  ],
+  "ammo": [
+    {
+      "id": "S022AM",
+      "army": "S",
+      "equipment_id": "S022E",
+      "points": 6,
+      "SP": 0,
+      "position": null,
+      "art_key": "ammo.K",
+      "entity_kind": "ammo",
+      "rule_version": "E5"
+    },
+    {
+      "id": "S078AM",
+      "army": "S",
+      "equipment_id": "S078E",
+      "points": 6,
+      "SP": 0,
+      "position": null,
+      "art_key": "ammo.K",
+      "entity_kind": "ammo",
+      "rule_version": "E5"
+    },
+    {
+      "id": "W048AM",
+      "army": "W",
+      "equipment_id": "W048E",
+      "points": 6,
+      "SP": 0,
+      "position": null,
+      "art_key": "ammo.K",
+      "entity_kind": "ammo",
+      "rule_version": "E5"
+    },
+    {
+      "id": "W049AM",
+      "army": "W",
+      "equipment_id": "W049E",
+      "points": 6,
+      "SP": 0,
+      "position": null,
+      "art_key": "ammo.K",
+      "entity_kind": "ammo",
+      "rule_version": "E5"
+    },
+    {
+      "id": "Q060AM",
+      "army": "Q",
+      "equipment_id": "Q060E",
+      "points": 6,
+      "SP": 0,
+      "position": null,
+      "art_key": "ammo.K",
+      "entity_kind": "ammo",
+      "rule_version": "E5"
+    }
+  ],
+  "weapons": [
+    {
+      "code": "B",
+      "name": "弓箭",
+      "range": 2,
+      "adjacent_bonus": 1
+    },
+    {
+      "code": "H",
+      "name": "旧式手铳、快枪",
+      "range": 1,
+      "adjacent_bonus": 1
+    },
+    {
+      "code": "N",
+      "name": "鸟铳",
+      "range": 2,
+      "adjacent_bonus": 1
+    },
+    {
+      "code": "M",
+      "name": "弓铳混编",
+      "range": 2,
+      "adjacent_bonus": 1
+    },
+    {
+      "code": "Z",
+      "name": "重铳、支架火枪",
+      "range": 3,
+      "adjacent_bonus": 1
+    },
+    {
+      "code": "L",
+      "name": "虎蹲等轻型近防炮",
+      "range": 2,
+      "adjacent_bonus": 2
+    },
+    {
+      "code": "K",
+      "name": "佛郎机、通用轻炮",
+      "range": 3,
+      "adjacent_bonus": 1
+    },
+    {
+      "code": "C",
+      "name": "红夷等重炮",
+      "range": 6,
+      "adjacent_bonus": 2
+    }
+  ]
+}
